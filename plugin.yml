@@ -1,0 +1,12 @@
+name: BuildLordCore
+version: '0.1'
+main: me.buildlord.Core
+api-version: '26.3'
+softdepend: [Multiverse-Core]
+commands:
+  language: { description: Change help language }
+  join: { description: Join an arena }
+  leave: { description: Leave the arena }
+  bl: { description: Arena setup, permission: buildlord.admin }
+permissions:
+  buildlord.admin: { default: op }
